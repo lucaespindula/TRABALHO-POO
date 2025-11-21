@@ -1,0 +1,9 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Trabalho_POO.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="Configuração" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Data Source=LUCAS\\SQL;Initial Catalog=Mercado;User ID=sa;Password=esamc123;</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

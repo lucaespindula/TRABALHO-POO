@@ -1,0 +1,14 @@
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\bin\Debug\Trabalho POO.exe.config
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\bin\Debug\Trabalho POO.exe
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\bin\Debug\Trabalho POO.pdb
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\obj\Debug\Trabalho POO.csproj.AssemblyReference.cache
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\obj\Debug\Trabalho_POO.cadastrar.resources
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\obj\Debug\Trabalho_POO.caixa.resources
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\obj\Debug\Trabalho_POO.consultar.resources
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\obj\Debug\Trabalho_POO.Form1.resources
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\obj\Debug\Trabalho_POO.Properties.Resources.resources
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\obj\Debug\Trabalho POO.csproj.GenerateResource.cache
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\obj\Debug\Trabalho POO.csproj.CoreCompileInputs.cache
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\obj\Debug\Trabalho POO.exe
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\obj\Debug\Trabalho POO.pdb
+C:\Users\luqui\OneDrive\Área de Trabalho\Programação\Trabalho POO\obj\Debug\Trabalho POO.exe.config

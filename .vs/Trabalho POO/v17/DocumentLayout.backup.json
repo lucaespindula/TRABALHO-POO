@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\luqui\\OneDrive\\\u00C1rea de Trabalho\\Programa\u00E7\u00E3o\\Trabalho POO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB4B5A2-A300-4882-BB3F-FC8B414EF747}|Trabalho POO.csproj|C:\\Users\\luqui\\OneDrive\\\u00C1rea de Trabalho\\Programa\u00E7\u00E3o\\Trabalho POO\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8EB4B5A2-A300-4882-BB3F-FC8B414EF747}|Trabalho POO.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB4B5A2-A300-4882-BB3F-FC8B414EF747}|Trabalho POO.csproj|C:\\Users\\luqui\\OneDrive\\\u00C1rea de Trabalho\\Programa\u00E7\u00E3o\\Trabalho POO\\caixa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8EB4B5A2-A300-4882-BB3F-FC8B414EF747}|Trabalho POO.csproj|solutionrelative:caixa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB4B5A2-A300-4882-BB3F-FC8B414EF747}|Trabalho POO.csproj|c:\\users\\luqui\\onedrive\\\u00E1rea de trabalho\\programa\u00E7\u00E3o\\trabalho poo\\cadastrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8EB4B5A2-A300-4882-BB3F-FC8B414EF747}|Trabalho POO.csproj|solutionrelative:cadastrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB4B5A2-A300-4882-BB3F-FC8B414EF747}|Trabalho POO.csproj|C:\\Users\\luqui\\OneDrive\\\u00C1rea de Trabalho\\Programa\u00E7\u00E3o\\Trabalho POO\\consultar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8EB4B5A2-A300-4882-BB3F-FC8B414EF747}|Trabalho POO.csproj|solutionrelative:consultar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "consultar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luqui\\OneDrive\\\u00C1rea de Trabalho\\Programa\u00E7\u00E3o\\Trabalho POO\\consultar.cs",
+              "RelativeDocumentMoniker": "consultar.cs",
+              "ToolTip": "C:\\Users\\luqui\\OneDrive\\\u00C1rea de Trabalho\\Programa\u00E7\u00E3o\\Trabalho POO\\consultar.cs [Design]",
+              "RelativeToolTip": "consultar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T13:26:58.939Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "cadastrar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luqui\\OneDrive\\\u00C1rea de Trabalho\\Programa\u00E7\u00E3o\\Trabalho POO\\cadastrar.cs",
+              "RelativeDocumentMoniker": "cadastrar.cs",
+              "ToolTip": "C:\\Users\\luqui\\OneDrive\\\u00C1rea de Trabalho\\Programa\u00E7\u00E3o\\Trabalho POO\\cadastrar.cs [Design]*",
+              "RelativeToolTip": "cadastrar.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T13:26:37.485Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "caixa.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luqui\\OneDrive\\\u00C1rea de Trabalho\\Programa\u00E7\u00E3o\\Trabalho POO\\caixa.cs",
+              "RelativeDocumentMoniker": "caixa.cs",
+              "ToolTip": "C:\\Users\\luqui\\OneDrive\\\u00C1rea de Trabalho\\Programa\u00E7\u00E3o\\Trabalho POO\\caixa.cs [Design]",
+              "RelativeToolTip": "caixa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T13:04:49.866Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\luqui\\OneDrive\\\u00C1rea de Trabalho\\Programa\u00E7\u00E3o\\Trabalho POO\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\luqui\\OneDrive\\\u00C1rea de Trabalho\\Programa\u00E7\u00E3o\\Trabalho POO\\Form1.cs [Design]*",
+              "RelativeToolTip": "Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T13:02:51.872Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
